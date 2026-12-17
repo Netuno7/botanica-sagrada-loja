@@ -4,23 +4,32 @@
 
 body {
   margin: 0;
-  background-color: #050505;
-  color: #f4f4f5;
-  font-family: 'Inter', sans-serif;
+  background-color: #F6F1E7;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(138, 154, 123, 0.16), transparent 42%),
+    radial-gradient(circle at 100% 30%, rgba(176, 141, 87, 0.10), transparent 38%);
+  background-attachment: fixed;
+  color: #1F2A1E;
+  font-family: 'Jost', system-ui, sans-serif;
   overflow-x: hidden;
 }
 
-/* Customização sutil da barra de rolagem para combinar com a estética */
+::selection {
+  background: #DCE3D2;
+  color: #1F2A1E;
+}
+
+/* Barra de rolagem em tons de sálvia */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #050505;
+  background: #F6F1E7;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1c1c1e;
+  background: #C9CFBE;
   border-radius: 10px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #D4AF37;
+  background: #3E5641;
 }
