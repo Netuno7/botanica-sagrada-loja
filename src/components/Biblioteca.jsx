@@ -5,7 +5,7 @@ import { EBOOKS, PRECO_EBOOK, PROMO_EBOOKS } from '../data/biblioteca';
 import { Divisor, Ramo, Folha } from './Ornamentos';
 import { formatarPreco } from '../utils/formatar';
 
-const nomeCompleto = (eb) => `E-book: ${eb.titulo}${eb.subtitulo && eb.subtitulo.startsWith('Volume') ? ` – ${eb.subtitulo}` : ''}`;
+const nomeCompleto = (eb) => `E-book: ${eb.titulo}${eb.subtitulo && eb.subtitulo.startsWith('Volume') ? ` – ${eb.subtitulo.split('·')[0].trim()}` : ''}`;
 
 export default function Biblioteca({ moeda, imagemPadrao, onAdicionar, onAdicionarVarios, onComprar, idsNaSacola = [], onIrSacola }) {
   const paraCarrinho = (eb) => ({
