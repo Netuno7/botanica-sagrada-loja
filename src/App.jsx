@@ -339,7 +339,6 @@ export default function App() {
   const ABAS_MENU = [
     { id: 'loja', nome: 'Experiências' },
     { id: 'biblioteca', nome: 'Biblioteca' },
-    { id: 'depoimentos', nome: 'Depoimentos' },
     { id: 'sobre', nome: 'Nossa Filosofia' }
   ];
 

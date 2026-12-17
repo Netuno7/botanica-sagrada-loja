@@ -103,7 +103,7 @@ export const PRODUTOS_MASTER = [
     nome: 'Óleo Botânico: Sucesso e Vitalidade',
     categoria: 'oleos',
     preco: 20.00,
-    imagem: '/produtos/oleo-prosperidade.jpg',
+    imagem: '/produtos/oleo-prosperidade.png',
     descricao: 'Óleo corporal enriquecido, formulado em uma base pura de Óleo Natural de Girassol com ervas estimulantes que trazem a energia radiante do Sol.',
     detalhes: ['Volume: 20ml', '100% Natural', 'Ervas: Canela, Laranja, Maçã e Alecrim', 'Livre de conservantes ou fragrâncias sintéticas']
   },
